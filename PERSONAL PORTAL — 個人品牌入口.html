@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<!-- saved from url=(0030)https://112.ok8x.com/11225717/ -->
+<html lang="zh-Hant-TW"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PERSONAL PORTAL — 個人品牌入口</title>
+  <meta name="description" content="一個簡潔、專業且容易客製化的個人品牌入口網站學生範本。">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="./PERSONAL PORTAL — 個人品牌入口_files/saved_resource"></script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="./PERSONAL PORTAL — 個人品牌入口_files/all.min.css">
+  
+  <!-- Google Fonts: Inter & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./PERSONAL PORTAL — 個人品牌入口_files/css2" rel="stylesheet">
+
+  <style>
+    /* Fixed Premium Dark Theme Colors */
+    :root {
+      --bg-main: #050505;
+      --bg-secondary: #0A0A0A;
+      --card-main: rgba(17, 17, 17, 0.88);
+      --surface-translucent: rgba(10, 10, 10, 0.85);
+      --text-primary: #FFFFFF;
+      --text-secondary: #E5E5E5;
+      --text-muted: #A3A3A3;
+      --border-subtle: rgba(255, 255, 255, 0.12);
+      --border-strong: rgba(255, 255, 255, 0.20);
+    }
+
+    body {
+      color: var(--text-primary);
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+    }
+
+    /* Dynamic Ocean Background Overlay */
+    .animated-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background-size: cover;
+      background-position: center;
+      animation: oceanSlideshow 10s infinite ease-in-out;
+    }
+
+    .bg-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(180deg, rgba(5,5,5,0.35) 0%, rgba(10,10,10,0.55) 100%);
+      backdrop-filter: blur(3px);
+      -webkit-backdrop-filter: blur(3px);
+    }
+
+    @keyframes oceanSlideshow {
+      0%, 100% {
+        transform: scale(1);
+        filter: brightness(0.85);
+      }
+      50% {
+        transform: scale(1.05);
+        filter: brightness(0.95);
+      }
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #050505;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .border-subtle {
+      border-color: var(--border-subtle);
+    }
+
+    .border-strong {
+      border-color: var(--border-strong);
+    }
+
+    .bg-card {
+      background-color: var(--card-main);
+    }
+
+    .bg-surface {
+      background-color: var(--surface-translucent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    /* Active Tab Style */
+    .tab-btn.active {
+      color: #FFFFFF;
+      border-bottom: 2px solid #FFFFFF;
+      font-weight: 600;
+    }
+    
+    .tab-btn {
+      color: var(--text-muted);
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text-secondary);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.top-0{top:0px}.-z-20{z-index:-20}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-2{margin-top:0.5rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-16{height:4rem}.h-24{height:6rem}.h-44{height:11rem}.h-8{height:2rem}.h-full{height:100%}.min-h-\[520px\]{min-height:520px}.min-h-screen{min-height:100vh}.w-1{width:0.25rem}.w-24{width:6rem}.w-44{width:11rem}.w-8{width:2rem}.w-full{width:100%}.max-w-6xl{max-width:72rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.flex-grow{flex-grow:1}.scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-all{-webkit-user-select:all;user-select:all}.resize-none{resize:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.space-x-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.625rem * var(--tw-space-x-reverse));margin-left:calc(0.625rem * calc(1 - var(--tw-space-x-reverse)))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.break-all{word-break:break-all}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.bg-zinc-100{--tw-bg-opacity:1;background-color:rgb(244 244 245 / var(--tw-bg-opacity, 1))}.bg-zinc-600{--tw-bg-opacity:1;background-color:rgb(82 82 91 / var(--tw-bg-opacity, 1))}.bg-zinc-800{--tw-bg-opacity:1;background-color:rgb(39 39 42 / var(--tw-bg-opacity, 1))}.bg-zinc-900{--tw-bg-opacity:1;background-color:rgb(24 24 27 / var(--tw-bg-opacity, 1))}.bg-zinc-900\/60{background-color:rgb(24 24 27 / 0.6)}.bg-zinc-950{--tw-bg-opacity:1;background-color:rgb(9 9 11 / var(--tw-bg-opacity, 1))}.bg-zinc-950\/40{background-color:rgb(9 9 11 / 0.4)}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-3{padding-bottom:0.75rem}.pt-4{padding-top:1rem}.pt-5{padding-top:1.25rem}.pt-6{padding-top:1.5rem}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-black{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-zinc-200{--tw-text-opacity:1;color:rgb(228 228 231 / var(--tw-text-opacity, 1))}.text-zinc-300{--tw-text-opacity:1;color:rgb(212 212 216 / var(--tw-text-opacity, 1))}.text-zinc-400{--tw-text-opacity:1;color:rgb(161 161 170 / var(--tw-text-opacity, 1))}.text-zinc-500{--tw-text-opacity:1;color:rgb(113 113 122 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.decoration-zinc-700{-webkit-text-decoration-color:#3f3f46;text-decoration-color:#3f3f46}.underline-offset-4{text-underline-offset:4px}.placeholder-zinc-600::placeholder{--tw-placeholder-opacity:1;color:rgb(82 82 91 / var(--tw-placeholder-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.selection\:bg-white *::selection{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.selection\:text-black *::selection{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.selection\:bg-white::selection{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.selection\:text-black::selection{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-700:hover{--tw-bg-opacity:1;background-color:rgb(63 63 70 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-800\/80:hover{background-color:rgb(39 39 42 / 0.8)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:decoration-zinc-400:hover{-webkit-text-decoration-color:#a1a1aa;text-decoration-color:#a1a1aa}.focus\:border-zinc-400:focus{--tw-border-opacity:1;border-color:rgb(161 161 170 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.group:hover .group-hover\:text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-zinc-300{--tw-text-opacity:1;color:rgb(212 212 216 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:h-28{height:7rem}.sm\:w-28{width:7rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:gap-8{gap:2rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-12{padding-top:3rem;padding-bottom:3rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:mx-0{margin-left:0px;margin-right:0px}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:justify-start{justify-content:flex-start}.lg\:text-left{text-align:left}}</style></head>
+<body class="flex flex-col min-h-screen justify-between selection:bg-white selection:text-black">
+
+  <!-- Dynamic Ocean Video Background -->
+  <video id="dynamic-bg-video" autoplay="" loop="" muted="" playsinline="" class="fixed inset-0 w-full h-full object-cover -z-20 scale-105 pointer-events-none">
+    <source id="video-source" src="15345036_1080_1920_24fps.mp4" type="video/mp4">
+  </video>
+  <div class="bg-overlay"></div>
+
+  <!-- HEADER -->
+  <header class="w-full border-b border-subtle bg-surface sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Left: Logo & Brand Entrance -->
+      <div class="flex items-center space-x-3">
+        <div id="header-logo-container" class="w-8 h-8 rounded-full overflow-hidden bg-zinc-800 flex items-center justify-center border border-subtle"><img src="./PERSONAL PORTAL — 個人品牌入口_files/11225717.jpg" alt="Logo" class="w-full h-full object-cover" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src=&#39;11225717.jpg.jpg&#39;;}else{this.onerror=null; this.parentElement.innerHTML=&#39;&lt;i class=\&#39;fa-solid fa-user text-xs text-zinc-400\&#39;&gt;&lt;/i&gt;&#39;;}"></div>
+        <span id="header-brand-title" class="text-sm font-medium tracking-wide text-zinc-200">Lin Xuan Yu Design</span>
+      </div>
+
+      <!-- Right: Visual Branding Metadata -->
+      <div class="text-xs font-mono tracking-widest text-zinc-500 uppercase">
+        PERSONAL PORTAL / 2026
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 flex-grow">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      
+      <!-- LEFT PANEL: Profile Area -->
+      <aside class="lg:col-span-5 bg-card border border-subtle rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-2xl">
+        <div>
+          <!-- Profile Logo -->
+          <div class="relative w-24 h-24 sm:w-28 sm:h-28 mb-6 mx-auto lg:mx-0">
+            <div id="profile-logo-wrapper" class="w-full h-full rounded-2xl overflow-hidden bg-zinc-900 border border-strong flex items-center justify-center p-1"><img src="./PERSONAL PORTAL — 個人品牌入口_files/11225717.jpg" alt="Profile Logo" class="w-full h-full object-cover rounded-xl" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src=&#39;11225717.jpg.jpg&#39;;}else{this.onerror=null; this.parentElement.innerHTML=&#39;&lt;div class=\&#39;flex flex-col items-center justify-center h-full text-zinc-600\&#39;&gt;&lt;i class=\&#39;fa-solid fa-circle-user text-4xl mb-1\&#39;&gt;&lt;/i&gt;&lt;span class=\&#39;text-[10px]\&#39;&gt;Logo&lt;/span&gt;&lt;/div&gt;&#39;;}"></div>
+          </div>
+
+          <!-- Name & Location Badge -->
+          <div class="text-center lg:text-left mb-6">
+            <h1 id="cfg-english-name" class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-1">Lin Xuan Yu</h1>
+            <div class="flex items-center justify-center lg:justify-start gap-2 text-zinc-400 text-sm font-medium mb-3">
+              <span id="cfg-chinese-name">林軒宇</span>
+              <span class="inline-block w-1 h-1 rounded-full bg-zinc-600"></span>
+              <span id="cfg-brand" class="text-zinc-300">Lin Xuan Yu Design</span>
+            </div>
+            
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-zinc-900 border border-subtle text-xs text-zinc-400">
+              <i class="fa-solid fa-location-dot text-zinc-500"></i>
+              <span id="cfg-location">台北，台灣</span>
+            </div>
+          </div>
+
+          <!-- Biography -->
+          <div class="border-t border-subtle pt-5 mb-6">
+            <p id="cfg-bio" class="text-zinc-300 text-sm leading-relaxed whitespace-pre-line">你好，我是林軒宇。專注於極簡視覺與品牌設計，探索數位體驗與視覺藝術的完美平衡。</p>
+          </div>
+
+          <!-- Email Contact -->
+          <div class="mb-6">
+            <div class="text-xs text-zinc-500 mb-1 uppercase tracking-wider font-mono">Email</div>
+            <a id="cfg-email-link" href="mailto:xuanyu.lin@example.com" class="text-sm text-zinc-200 hover:text-white transition-colors underline underline-offset-4 decoration-zinc-700 hover:decoration-zinc-400 break-all">xuanyu.lin@example.com</a>
+          </div>
+        </div>
+
+        <!-- Quote Block -->
+        <div class="border-t border-subtle pt-5 mt-2 bg-zinc-950/40 p-4 rounded-xl border border-subtle">
+          <blockquote id="cfg-quote" class="text-xs sm:text-sm italic text-zinc-300 leading-relaxed">「人心中仍須保有混沌，才能誕生一顆會跳舞的星。」</blockquote>
+          <p id="cfg-quote-author" class="text-right text-xs text-zinc-500 mt-2 font-mono">— Nietzsche</p>
+        </div>
+      </aside>
+
+      <!-- RIGHT PANEL: Tabbed Content Area -->
+      <section class="lg:col-span-7 bg-card border border-subtle rounded-2xl p-6 sm:p-8 shadow-2xl min-h-[520px] flex flex-col">
+        
+        <!-- Navigation Tabs -->
+        <nav class="flex border-b border-subtle mb-6 gap-6 sm:gap-8 overflow-x-auto text-sm">
+          <button id="tab-btn-social" onclick="switchTab(&#39;social&#39;)" class="tab-btn active pb-3 font-medium whitespace-nowrap focus:outline-none">
+            社群連結
+          </button>
+          <button id="tab-btn-guestbook" onclick="switchTab(&#39;guestbook&#39;)" class="tab-btn pb-3 font-medium whitespace-nowrap focus:outline-none">
+            留言板
+          </button>
+          <button id="tab-btn-about" onclick="switchTab(&#39;about&#39;)" class="tab-btn pb-3 font-medium whitespace-nowrap focus:outline-none">
+            關於我
+          </button>
+        </nav>
+
+        <!-- TAB 1: 社群連結 (Social Links) -->
+        <div id="tab-content-social" class="tab-page space-y-3">
+          <div id="social-cards-container" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <a href="https://example.com/" target="_blank" rel="noopener noreferrer" class="bg-zinc-900/60 hover:bg-zinc-800/80 border border-subtle hover:border-strong rounded-xl p-4 transition-all duration-200 group flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center space-x-2.5">
+                <i class="fa-solid fa-globe text-lg text-zinc-300 group-hover:text-white"></i>
+                <span class="text-sm font-semibold text-white">個人網站</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-500 group-hover:text-zinc-300"></i>
+            </div>
+            <p class="text-xs text-zinc-400 group-hover:text-zinc-300">探索更多個人作品與專案。</p>
+          </a>
+        
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="bg-zinc-900/60 hover:bg-zinc-800/80 border border-subtle hover:border-strong rounded-xl p-4 transition-all duration-200 group flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center space-x-2.5">
+                <i class="fa-brands fa-instagram text-lg text-zinc-300 group-hover:text-white"></i>
+                <span class="text-sm font-semibold text-white">Instagram</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-500 group-hover:text-zinc-300"></i>
+            </div>
+            <p class="text-xs text-zinc-400 group-hover:text-zinc-300">分享生活、攝影與創作內容。</p>
+          </a>
+        
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="bg-zinc-900/60 hover:bg-zinc-800/80 border border-subtle hover:border-strong rounded-xl p-4 transition-all duration-200 group flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center space-x-2.5">
+                <i class="fa-brands fa-facebook text-lg text-zinc-300 group-hover:text-white"></i>
+                <span class="text-sm font-semibold text-white">Facebook</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-500 group-hover:text-zinc-300"></i>
+            </div>
+            <p class="text-xs text-zinc-400 group-hover:text-zinc-300">文章、近況與社群分享。</p>
+          </a>
+        
+          <a href="https://www.threads.com/" target="_blank" rel="noopener noreferrer" class="bg-zinc-900/60 hover:bg-zinc-800/80 border border-subtle hover:border-strong rounded-xl p-4 transition-all duration-200 group flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center space-x-2.5">
+                <i class="fa-solid fa-at text-lg text-zinc-300 group-hover:text-white"></i>
+                <span class="text-sm font-semibold text-white">Threads</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-500 group-hover:text-zinc-300"></i>
+            </div>
+            <p class="text-xs text-zinc-400 group-hover:text-zinc-300">日常想法與社群互動。</p>
+          </a>
+        
+          <a href="facetime-audio://YOUR_PHONE_OR_EMAIL" target="_blank" rel="noopener noreferrer" class="bg-zinc-900/60 hover:bg-zinc-800/80 border border-subtle hover:border-strong rounded-xl p-4 transition-all duration-200 group flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center space-x-2.5">
+                <i class="fa-solid fa-phone text-lg text-zinc-300 group-hover:text-white"></i>
+                <span class="text-sm font-semibold text-white">FaceTime Audio</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-500 group-hover:text-zinc-300"></i>
+            </div>
+            <p class="text-xs text-zinc-400 group-hover:text-zinc-300">透過 Apple 裝置進行語音聯絡。</p>
+          </a>
+        
+            <div onclick="openLineModal()" class="cursor-pointer bg-zinc-900/60 hover:bg-zinc-800/80 border border-subtle hover:border-strong rounded-xl p-4 transition-all duration-200 group flex flex-col justify-between">
+              <div class="flex items-center justify-between mb-2">
+                <div class="flex items-center space-x-2.5">
+                  <i class="fa-brands fa-line text-lg text-zinc-300 group-hover:text-white"></i>
+                  <span class="text-sm font-semibold text-white">LINE</span>
+                </div>
+                <i class="fa-solid fa-qrcode text-xs text-zinc-500 group-hover:text-zinc-300"></i>
+              </div>
+              <p class="text-xs text-zinc-400 group-hover:text-zinc-300">透過 LINE 聯絡。</p>
+            </div>
+          
+          <a href="https://wa.me/YOUR_PHONE_NUMBER" target="_blank" rel="noopener noreferrer" class="bg-zinc-900/60 hover:bg-zinc-800/80 border border-subtle hover:border-strong rounded-xl p-4 transition-all duration-200 group flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center space-x-2.5">
+                <i class="fa-brands fa-whatsapp text-lg text-zinc-300 group-hover:text-white"></i>
+                <span class="text-sm font-semibold text-white">WhatsApp</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-500 group-hover:text-zinc-300"></i>
+            </div>
+            <p class="text-xs text-zinc-400 group-hover:text-zinc-300">透過 WhatsApp 聯絡。</p>
+          </a>
+        
+          <a href="https://m.me/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" class="bg-zinc-900/60 hover:bg-zinc-800/80 border border-subtle hover:border-strong rounded-xl p-4 transition-all duration-200 group flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center space-x-2.5">
+                <i class="fa-brands fa-facebook-messenger text-lg text-zinc-300 group-hover:text-white"></i>
+                <span class="text-sm font-semibold text-white">Messenger</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-500 group-hover:text-zinc-300"></i>
+            </div>
+            <p class="text-xs text-zinc-400 group-hover:text-zinc-300">透過 Messenger 聯絡。</p>
+          </a>
+        </div>
+        </div>
+
+        <!-- TAB 2: 留言板 (Guestbook) -->
+        <div id="tab-content-guestbook" class="tab-page hidden space-y-6">
+          <div class="border-b border-subtle pb-3">
+            <h2 class="text-lg font-semibold text-white">訪客留言板</h2>
+            <p class="text-xs text-zinc-400 mt-0.5">歡迎留下你的想法或問候。</p>
+          </div>
+
+          <!-- Comment Input Form -->
+          <form id="guestbook-form" onsubmit="handleGuestbookSubmit(event)" class="space-y-4">
+            <div>
+              <label for="gb-name" class="block text-xs font-medium text-zinc-400 mb-1">姓名</label>
+              <input type="text" id="gb-name" required="" placeholder="請輸入你的姓名" class="w-full bg-zinc-900 border border-subtle rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-zinc-400 transition-colors">
+            </div>
+
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <label for="gb-content" class="block text-xs font-medium text-zinc-400">留言內容</label>
+                <span id="char-count" class="text-xs font-mono text-zinc-500">0 / 150</span>
+              </div>
+              <textarea id="gb-content" required="" maxlength="150" rows="3" placeholder="請輸入留言內容..." oninput="updateCharCount()" class="w-full bg-zinc-900 border border-subtle rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-zinc-400 transition-colors resize-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-zinc-100 text-black hover:bg-white font-medium text-sm py-2.5 rounded-xl transition-colors">
+              送出留言
+            </button>
+          </form>
+
+          <!-- Guestbook List -->
+          <div class="pt-4 border-t border-subtle">
+            <h3 class="text-xs font-mono uppercase tracking-wider text-zinc-500 mb-4">過往留言</h3>
+            <div id="guestbook-list" class="space-y-3"><p class="text-xs text-zinc-500 text-center py-6">目前還沒有留言。</p></div>
+          </div>
+        </div>
+
+        <!-- TAB 3: 關於我 (About Me) -->
+        <div id="tab-content-about" class="tab-page hidden space-y-8">
+          <div>
+            <h2 class="text-lg font-semibold text-white mb-2">個人簡介 &amp; 設計理念</h2>
+            <p class="text-sm text-zinc-300 leading-relaxed mb-3">
+              你好！這是一個個人品牌入口網站範本。
+            </p>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              你可以在這裡介紹自己的背景、專業、設計理念、興趣或個人品牌故事。透過乾淨極簡的介面呈現專注與品質。
+            </p>
+          </div>
+
+          <div class="border-t border-subtle pt-6">
+            <h3 class="text-base font-medium text-white mb-2">關於個人 Logo 識別</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              介紹你的 Logo 如何結合個人姓名、品牌理念、設計風格或象徵元素。
+            </p>
+          </div>
+
+          <div class="border-t border-subtle pt-6">
+            <h3 class="text-xs font-mono text-zinc-500 uppercase tracking-wider mb-4">品牌資訊與細節</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+              <div class="bg-zinc-900/60 border border-subtle rounded-xl p-3.5">
+                <span class="text-zinc-500 block mb-1">設計風格</span>
+                <span class="text-zinc-200 font-medium">極簡 / 現代 / 個人品牌</span>
+              </div>
+              <div class="bg-zinc-900/60 border border-subtle rounded-xl p-3.5">
+                <span class="text-zinc-500 block mb-1">專業領域</span>
+                <span class="text-zinc-200 font-medium">品牌識別 / 數位設計</span>
+              </div>
+              <div class="bg-zinc-900/60 border border-subtle rounded-xl p-3.5">
+                <span class="text-zinc-500 block mb-1">合作方式</span>
+                <span class="text-zinc-200 font-medium">Email / 社群訊息</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="w-full border-t border-subtle py-6 text-center text-xs text-zinc-500">
+    <div class="max-w-6xl mx-auto px-4">
+      © 2026 Lin Xuan Yu. 版權所有。
+    </div>
+  </footer>
+
+  <!-- LINE MODAL -->
+  <div id="line-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-zinc-900 border border-strong rounded-2xl max-w-sm w-full p-6 text-center relative shadow-2xl">
+      <h3 class="text-lg font-bold text-white mb-4">加入 LINE 好友</h3>
+      
+      <!-- QR Code Placeholder/Image -->
+      <div class="w-44 h-44 mx-auto mb-4 bg-zinc-950 border border-subtle rounded-xl p-2 flex items-center justify-center">
+        <img id="modal-line-qr" src="https://112.ok8x.com/11225717/" alt="LINE QR Code" class="w-full h-full object-contain rounded-lg">
+      </div>
+
+      <div class="mb-6">
+        <span class="text-xs text-zinc-500 block mb-1">LINE ID</span>
+        <span id="modal-line-id" class="text-base font-mono font-semibold text-zinc-200 select-all">
+          0905693726
+        </span>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex gap-3">
+        <button id="btn-copy-line" onclick="copyLineId()" class="flex-1 bg-zinc-100 text-black hover:bg-white font-medium text-sm py-2.5 rounded-xl transition-colors">
+          複製 ID
+        </button>
+        <button onclick="closeLineModal()" class="flex-1 bg-zinc-800 text-zinc-300 hover:bg-zinc-700 font-medium text-sm py-2.5 rounded-xl transition-colors">
+          關閉
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDENT CONFIGURATION & LOGIC -->
+  <script>
+    /* 
+      ==================================================
+      學生個人資料設定 (STUDENT_CONFIG)
+      請在此修改你的個人資訊即可完成設定。
+      ==================================================
+    */
+    const STUDENT_CONFIG = {
+      name: "Lin Xuan Yu",
+      chineseName: "林軒宇",
+      brand: "Lin Xuan Yu Design",
+      location: "台北，台灣",
+      email: "xuanyu.lin@example.com",
+      website: "https://example.com",
+      instagram: "https://www.instagram.com/",
+      instagramUsername: "@YOUR_USERNAME",
+      facebook: "https://www.facebook.com/",
+      facebookUsername: "YOUR_USERNAME",
+      threads: "https://www.threads.com/",
+      threadsUsername: "@YOUR_USERNAME",
+      whatsapp: "https://wa.me/YOUR_PHONE_NUMBER",
+      messenger: "https://m.me/YOUR_USERNAME",
+      facetime: "facetime-audio://YOUR_PHONE_OR_EMAIL",
+      lineId: "0905693726",
+      logo: "11225717.jpg",
+      bgVideo: "15345036_1080_1920_24fps.mp4",
+      lineQrCode: "assets/images/line-qr-placeholder.png",
+      quote: "「人心中仍須保有混沌，才能誕生一顆會跳舞的星。」",
+      quoteAuthor: "— Nietzsche",
+      bio: "你好，我是林軒宇。專注於極簡視覺與品牌設計，探索數位體驗與視覺藝術的完美平衡。"
+    };
+
+    /* TAB SWITCHING LOGIC */
+    function switchTab(tabName) {
+      const tabs = ['social', 'guestbook', 'about'];
+      tabs.forEach(t => {
+        const btn = document.getElementById(`tab-btn-${t}`);
+        const content = document.getElementById(`tab-content-${t}`);
+        if (t === tabName) {
+          btn?.classList.add('active');
+          content?.classList.remove('hidden');
+        } else {
+          btn?.classList.remove('active');
+          content?.classList.add('hidden');
+        }
+      });
+    }
+
+    /* SOCIAL CARDS DATA & RENDER */
+    function renderSocialCards() {
+      const cardsContainer = document.getElementById('social-cards-container');
+      if (!cardsContainer) return;
+
+      const socialLinks = [
+        { title: "個人網站", desc: "探索更多個人作品與專案。", icon: "fa-solid fa-globe", url: STUDENT_CONFIG.website },
+        { title: "Instagram", desc: "分享生活、攝影與創作內容。", icon: "fa-brands fa-instagram", url: STUDENT_CONFIG.instagram },
+        { title: "Facebook", desc: "文章、近況與社群分享。", icon: "fa-brands fa-facebook", url: STUDENT_CONFIG.facebook },
+        { title: "Threads", desc: "日常想法與社群互動。", icon: "fa-solid fa-at", url: STUDENT_CONFIG.threads },
+        { title: "FaceTime Audio", desc: "透過 Apple 裝置進行語音聯絡。", icon: "fa-solid fa-phone", url: STUDENT_CONFIG.facetime },
+        { title: "LINE", desc: "透過 LINE 聯絡。", icon: "fa-brands fa-line", isLine: true },
+        { title: "WhatsApp", desc: "透過 WhatsApp 聯絡。", icon: "fa-brands fa-whatsapp", url: STUDENT_CONFIG.whatsapp },
+        { title: "Messenger", desc: "透過 Messenger 聯絡。", icon: "fa-brands fa-facebook-messenger", url: STUDENT_CONFIG.messenger }
+      ];
+
+      cardsContainer.innerHTML = socialLinks.map(link => {
+        if (link.isLine) {
+          return `
+            <div onclick="openLineModal()" class="cursor-pointer bg-zinc-900/60 hover:bg-zinc-800/80 border border-subtle hover:border-strong rounded-xl p-4 transition-all duration-200 group flex flex-col justify-between">
+              <div class="flex items-center justify-between mb-2">
+                <div class="flex items-center space-x-2.5">
+                  <i class="${link.icon} text-lg text-zinc-300 group-hover:text-white"></i>
+                  <span class="text-sm font-semibold text-white">${link.title}</span>
+                </div>
+                <i class="fa-solid fa-qrcode text-xs text-zinc-500 group-hover:text-zinc-300"></i>
+              </div>
+              <p class="text-xs text-zinc-400 group-hover:text-zinc-300">${link.desc}</p>
+            </div>
+          `;
+        }
+        return `
+          <a href="${link.url}" target="_blank" rel="noopener noreferrer" class="bg-zinc-900/60 hover:bg-zinc-800/80 border border-subtle hover:border-strong rounded-xl p-4 transition-all duration-200 group flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center space-x-2.5">
+                <i class="${link.icon} text-lg text-zinc-300 group-hover:text-white"></i>
+                <span class="text-sm font-semibold text-white">${link.title}</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-500 group-hover:text-zinc-300"></i>
+            </div>
+            <p class="text-xs text-zinc-400 group-hover:text-zinc-300">${link.desc}</p>
+          </a>
+        `;
+      }).join('');
+    }
+
+    /* LINE MODAL LOGIC */
+    function openLineModal() {
+      document.getElementById('modal-line-id').innerText = STUDENT_CONFIG.lineId;
+      document.getElementById('modal-line-qr').src = STUDENT_CONFIG.lineQrCode || "https://placehold.co/200x200/18181b/ffffff?text=QR+Code";
+      document.getElementById('line-modal').classList.remove('hidden');
+    }
+
+    function closeLineModal() {
+      document.getElementById('line-modal').classList.add('hidden');
+      const btn = document.getElementById('btn-copy-line');
+      if (btn) btn.innerText = "複製 ID";
+    }
+
+    function copyLineId() {
+      const tempInput = document.createElement("input");
+      tempInput.value = STUDENT_CONFIG.lineId;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand("copy");
+      document.body.removeChild(tempInput);
+
+      const btn = document.getElementById('btn-copy-line');
+      if (btn) {
+        btn.innerText = "已複製";
+        setTimeout(() => { btn.innerText = "複製 ID"; }, 2000);
+      }
+    }
+
+    /* GUESTBOOK LOGIC */
+    const GUESTBOOK_STORAGE_KEY = 'student_portal_guestbook';
+
+    function getGuestbookData() {
+      try {
+        const raw = localStorage.getItem(GUESTBOOK_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function updateCharCount() {
+      const textarea = document.getElementById('gb-content');
+      const counter = document.getElementById('char-count');
+      if (textarea && counter) {
+        counter.innerText = `${textarea.value.length} / 150`;
+      }
+    }
+
+    function renderGuestbook() {
+      const listEl = document.getElementById('guestbook-list');
+      if (!listEl) return;
+
+      const items = getGuestbookData();
+      if (items.length === 0) {
+        listEl.innerHTML = `<p class="text-xs text-zinc-500 text-center py-6">目前還沒有留言。</p>`;
+        return;
+      }
+
+      listEl.innerHTML = items.map((item, index) => `
+        <div class="bg-zinc-900/50 border border-subtle rounded-xl p-4 relative group">
+          <div class="flex justify-between items-start mb-1.5">
+            <span class="text-xs font-semibold text-zinc-200">${escapeHtml(item.name)}</span>
+            <span class="text-[10px] font-mono text-zinc-500">${item.date}</span>
+          </div>
+          <p class="text-xs text-zinc-300 leading-relaxed break-words">${escapeHtml(item.content)}</p>
+          <button onclick="deleteGuestbookEntry(${index})" class="mt-2 text-[11px] text-zinc-500 hover:text-red-400 transition-colors">
+            刪除
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function handleGuestbookSubmit(e) {
+      e.preventDefault();
+      const nameInput = document.getElementById('gb-name');
+      const contentInput = document.getElementById('gb-content');
+
+      if (!nameInput.value.trim() || !contentInput.value.trim()) return;
+
+      const items = getGuestbookData();
+      const newItem = {
+        name: nameInput.value.trim(),
+        content: contentInput.value.trim(),
+        date: new Date().toLocaleDateString('zh-TW', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })
+      };
+
+      items.unshift(newItem);
+      try {
+        localStorage.setItem(GUESTBOOK_STORAGE_KEY, JSON.stringify(items));
+      } catch (err) {}
+
+      nameInput.value = '';
+      contentInput.value = '';
+      updateCharCount();
+      renderGuestbook();
+    }
+
+    function deleteGuestbookEntry(index) {
+      const items = getGuestbookData();
+      items.splice(index, 1);
+      try {
+        localStorage.setItem(GUESTBOOK_STORAGE_KEY, JSON.stringify(items));
+      } catch (err) {}
+      renderGuestbook();
+    }
+
+    function escapeHtml(text) {
+      return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+    }
+
+    /* RENDER PROFILE DATA FROM CONFIG */
+    function applyConfigToUI() {
+      // Profile Info
+      document.getElementById('cfg-english-name').innerText = STUDENT_CONFIG.name;
+      document.getElementById('cfg-chinese-name').innerText = STUDENT_CONFIG.chineseName;
+      document.getElementById('cfg-brand').innerText = STUDENT_CONFIG.brand;
+      document.getElementById('header-brand-title').innerText = STUDENT_CONFIG.brand;
+      document.getElementById('cfg-location').innerText = STUDENT_CONFIG.location;
+      document.getElementById('cfg-bio').innerText = STUDENT_CONFIG.bio;
+      
+      const emailEl = document.getElementById('cfg-email-link');
+      if (emailEl) {
+        emailEl.innerText = STUDENT_CONFIG.email;
+        emailEl.href = `mailto:${STUDENT_CONFIG.email}`;
+      }
+
+      document.getElementById('cfg-quote').innerText = STUDENT_CONFIG.quote;
+      document.getElementById('cfg-quote-author').innerText = STUDENT_CONFIG.quoteAuthor;
+
+      // Logos
+      const headerLogo = document.getElementById('header-logo-container');
+      if (headerLogo) {
+        headerLogo.innerHTML = `<img src="${STUDENT_CONFIG.logo}" alt="Logo" class="w-full h-full object-cover" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='${STUDENT_CONFIG.logo}.jpg';}else{this.onerror=null; this.parentElement.innerHTML='<i class=\\'fa-solid fa-user text-xs text-zinc-400\\'></i>';}">`;
+      }
+
+      const profileLogo = document.getElementById('profile-logo-wrapper');
+      if (profileLogo) {
+        profileLogo.innerHTML = `<img src="${STUDENT_CONFIG.logo}" alt="Profile Logo" class="w-full h-full object-cover rounded-xl" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='${STUDENT_CONFIG.logo}.jpg';}else{this.onerror=null; this.parentElement.innerHTML='<div class=\\'flex flex-col items-center justify-center h-full text-zinc-600\\'><i class=\\'fa-solid fa-circle-user text-4xl mb-1\\'></i><span class=\\'text-[10px]\\'>Logo</span></div>';}">`;
+      }
+
+      // Video Background Setup
+      const videoSource = document.getElementById('video-source');
+      const bgVideo = document.getElementById('dynamic-bg-video');
+      if (videoSource && bgVideo && STUDENT_CONFIG.bgVideo) {
+        videoSource.src = STUDENT_CONFIG.bgVideo;
+        bgVideo.load();
+      }
+    }
+
+    /* INITIALIZATION */
+    window.onload = function() {
+      applyConfigToUI();
+      renderSocialCards();
+      renderGuestbook();
+    };
+  </script>
+
+</body></html>
